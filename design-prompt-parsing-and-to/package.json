@@ -1,0 +1,18 @@
+===
+{
+  "name": "prompt-viz-parser",
+  "version": "1.0.0",
+  "description": "Core library for parsing prompt templates, identifying variables, counting tokens, and producing a structured AST",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build"
+  },
+  "keywords": ["prompt", "parser", "ast", "token", "visualization"],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  }
+}
+===
